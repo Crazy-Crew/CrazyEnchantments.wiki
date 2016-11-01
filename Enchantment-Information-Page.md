@@ -10,7 +10,7 @@
 * Springs: Gives the player a small jump boost.
 * Anti-Gravity: Gives the player a bigger jump boost.
 * Gears: Gives the player a speed boost.
-* Rocket: When the player is low on HP there is a chance they will fly back words to escape battle.
+* Rocket: When the player is low on HP there is a chance they will fly backwards to escape battle.
 * **Wings: Allows players to fly in faction land or in specified regions.
 
 ## Armor
@@ -47,27 +47,27 @@
 * Multi-Arrow: Has a chance to shoot multiple arrows.
 
 ## Swords
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Vampire: Has a chance to heal you by one heart when attacking.
+* Life-Steal: Has a chance to steal your enemies's health.
+* Double-Damage: Has a chance to deal double damage.
+* SlowMo: Has a chance to give the enemy slowness.
+* Blindness: Has a chance to give the enemy blindness.
+* Viper: Has a chance to give the enemy poison.
+* Fast-Turn: Has a chance to deal more damage.
+* Light-Weight: Has a chance to give the user haste.
+* Confusion: Has the chance to give the enemy confusion.
+* Disarmer: Has a chance to take the enemies's armor off.
+* Execute: Has a chance to get strength when the enemy is low HP.
+* Headless: Has a chance to drop the enemies's head.
+* Inquisitive: Has a chance to give a lot more XP.
+* Nutrition: Has a chance to feed you while fighting.
+* Obliterate: Has a chance to send your enemy flying backwards.
+* Paralyze: Has a chance to give your enemy slowness and mining fatigue.
+* Skill-Swipe: Has a chance to steal your enemies's XP.
+* Snare: Has a chance to give your enemy slowness and mining fatigue.
+* Trap: Has a chance to give your enemy a high dose of slowness.
+* Wither: Has a chance to give your enemy wither.
+* Rage: Does more damage the longer you fight an enemy.
 
 ## Axes
 * Blessed: Has a chance to remove all negative effects from the user.
@@ -85,7 +85,7 @@
 
 ## Pickaxe
 * Auto-Smelt: Has a chance to smelt ore and drop more then one ore.
-* Experience: Has a chance to give you a lot more xp from block breaking.
+* Experience: Has a chance to give you a lot more XP from block breaking.
 * Blast: Breaks a radius of 3x3 and gets thicker the higher the level is of the enchantment.
 * Furnace: Always smelts your ores into ingots.
 
