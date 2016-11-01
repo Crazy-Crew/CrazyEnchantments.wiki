@@ -48,6 +48,26 @@
 
 ## Swords
 * 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
 ## Axes
 * Blessed: Has a chance to remove all negative effects from the user.
