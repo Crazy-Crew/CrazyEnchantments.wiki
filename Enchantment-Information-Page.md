@@ -26,19 +26,25 @@
 * Multi-Arrow: Has a chance to shoot multiple arrows.
 
 ## Swords
-*
+* 
 
 ## Axes
-*
+* Blessed: Has a chance to remove all negative effects from the user.
+* FeedMe: Has a chance to feed the player while fighting.
+* Dizzy: Has a chance to give the player you attack confusion.
+* Berserk: Has a chance to give you strength and mining fatigue when fighting.
+* Cursed: Has a chance to give the player you attack mining fatigue.
+* Rekt: Has a chance to deal double damage.
+* Decapitation: Has a chance to drop the players head on death.
 
 ## Tools
-*
+* 
 
 ## Pickaxe
-*
+* 
 
 ## Misc
-*
+* 
 
 Any enchantments with * means they only work with one of these plugins. [Feudal](https://www.spigotmc.org/resources/feudal-completely-configurable.22873/), [Factions By Massive Craft](https://www.spigotmc.org/resources/factions.1900/), or [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/).
 
