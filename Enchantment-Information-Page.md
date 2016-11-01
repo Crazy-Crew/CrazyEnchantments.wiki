@@ -50,7 +50,3 @@
 
 ## Misc
 * HellForged: Place on any item that takes damage and while walking will slowly fix that item.
-
-Any enchantments with * means they only work with one of these plugins. [Feudal](https://www.spigotmc.org/resources/feudal-completely-configurable.22873/), [Factions By Massive Craft](https://www.spigotmc.org/resources/factions.1900/), or [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/).
-
-Any enchantments with ** means they work with Factions plugins, [World Guard](https://dev.bukkit.org/bukkit-plugins/worldguard/) regions, and [ASkyBlock](https://www.spigotmc.org/resources/a-skyblock.1220/).
