@@ -14,7 +14,28 @@
 * **Wings: Allows players to fly in faction land or in specified regions.
 
 ## Armor
-*
+* Burn-Shield: Gives the player fire resistance.
+* Overload: Gives the player health boost.
+* Self-Destruct: When the player dies it will cause an explosion.
+* Hulk: Gives the player strength, damage resistance, and slowness.
+* Ninja: Gives the player health boost and speed.
+* Enlightened: Has a chance to heal you when being attacked.
+* Freeze: Has a chance to give your attacker slowness.
+* Fortify: Has a chance to give your attacker weakness.
+* Molten: Has a chance to set your attacker on fire.
+* Pain-Giver: Has a chance to give your attacker poison.
+* Savior: Has a cut incoming damage in haft.
+* Nursery: Has a chance to heal you while walking.
+* Insomnia: Gives you confusion, mining fatigue, and slowness but gives you a high chance to deal double damage.
+* Valor: Gives the player resistance.
+* Smoke-Bomb: Has a chance to give the attacker slowness and blindness so you can get away.
+* Drunk: Gives you strength, mining fatigue, and slowness.
+* Voodoo: Has a chance to give your attacker weakness.
+* Recover: After killing a player you gain regeneration and absorption hearts.
+* Cactus: Has a chance to damage the player that damaged you.
+* *Angel: Gives nearby faction members regeneration.
+* StormCaller: Has a chance to strike the player attacking you.
+* *Leadership: When faction members a near it makes you do more damage.
 
 ## Bow
 * Piercing: Has a chance to deal double damage.
