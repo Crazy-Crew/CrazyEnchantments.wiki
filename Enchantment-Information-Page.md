@@ -38,13 +38,18 @@
 * Decapitation: Has a chance to drop the players head on death.
 
 ## Tools
-* 
+* Telepathy: When you break a block it will automatically go into your inventory.
+* Haste: When placed in your hand it will give you haste.
+* Oxygenate: When placed in your hand it will let you breath under water.
 
 ## Pickaxe
-* 
+* Auto-Smelt: Has a chance to smelt ore and drop more then one ore.
+* Experience: Has a chance to give you a lot more xp from block breaking.
+* Blast: Breaks a radius of 3x3 and gets thicker the higher the level is of the enchantment.
+* Furnace: Always smelts your ores into ingots.
 
 ## Misc
-* 
+* HellForged: Place on any item that takes damage and while walking will slowly fix that item.
 
 Any enchantments with * means they only work with one of these plugins. [Feudal](https://www.spigotmc.org/resources/feudal-completely-configurable.22873/), [Factions By Massive Craft](https://www.spigotmc.org/resources/factions.1900/), or [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/).
 
