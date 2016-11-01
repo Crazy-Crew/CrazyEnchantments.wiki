@@ -13,6 +13,33 @@
 * Rocket: When the player is low on HP there is a chance they will fly back words to escape battle.
 * **Wings: Allows players to fly in faction land or in specified regions.
 
+## Armor
+*
+
+## Bow
+* Piercing: Has a chance to deal double damage.
+* Doctor: Has a chance to heal a player when hit.
+* Boom: Has a chance to spawn TnT where the arrow lands.
+* Venom: Has a chance to give poison to the player shot.
+* Ice-Freeze: Has a chance to give the player shot slowness.
+* Lightning: Has a chance to strike lightning where the arrow lands.
+* Multi-Arrow: Has a chance to shoot multiple arrows.
+
+## Swords
+*
+
+## Axes
+*
+
+## Tools
+*
+
+## Pickaxe
+*
+
+## Misc
+*
+
 Any enchantments with * means they only work with one of these plugins. [Feudal](https://www.spigotmc.org/resources/feudal-completely-configurable.22873/), [Factions By Massive Craft](https://www.spigotmc.org/resources/factions.1900/), or [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/).
 
 Any enchantments with ** means they work with Factions plugins, [World Guard](https://dev.bukkit.org/bukkit-plugins/worldguard/) regions, and [ASkyBlock](https://www.spigotmc.org/resources/a-skyblock.1220/).
