@@ -36,6 +36,9 @@
 * *Angel: Gives nearby faction members regeneration.
 * StormCaller: Has a chance to strike the player attacking you.
 * *Leadership: When faction members a near it makes you do more damage.
+* Blizzard: Gives nearby enemies slowness until they are away from you.
+* SandStorm: Gives nearby players blindness for 10 seconds, 1/38 chance, and a 30 second cool down time (-5sec per level).
+* AcidRain: Gives nearby players poison II for 4 seconds, 1/45 chance, and a 30 second cool down time (-5sec per level).
 
 ## Bow
 * Piercing: Has a chance to deal double damage.
