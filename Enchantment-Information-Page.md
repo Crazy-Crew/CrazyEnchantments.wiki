@@ -24,7 +24,7 @@
 * Fortify: Has a chance to give your attacker weakness.
 * Molten: Has a chance to set your attacker on fire.
 * Pain-Giver: Has a chance to give your attacker poison.
-* Savior: Has a cut incoming damage in haft.
+* Savior: Has a cut incoming damage in half.
 * Nursery: Has a chance to heal you while walking.
 * Insomnia: Gives you confusion, mining fatigue, and slowness but gives you a high chance to deal double damage.
 * Valor: Gives the player resistance.
