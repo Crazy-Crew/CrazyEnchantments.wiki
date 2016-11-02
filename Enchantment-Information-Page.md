@@ -40,7 +40,7 @@
 * Intimidate: Gives all nearby players on weakness until they are away from you.
 * SandStorm: Gives nearby players blindness for 10 seconds, 1/38 chance, and a 30 second cool down time (-5sec per level).
 * AcidRain: Gives nearby players poison II for 4 seconds, 1/45 chance, and a 30 second cool down time (-5sec per level).
-* Radiant: Sets all nearby players on fire until they are away from you, 5 Seconds 1/50 chance with a 15 second cool down (-5sec per level).
+* Radiant: Sets all nearby players on fire until they are away from you, 5 Seconds 1/25 chance with a 15 second cool down (-5sec per level).
 
 ## Bow
 * Piercing: Has a chance to deal double damage.
