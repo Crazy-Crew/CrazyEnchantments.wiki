@@ -41,7 +41,6 @@
 * **SandStorm**: Gives nearby players blindness for 10 seconds, 1/38 chance, and a 30 second cool down time (-5sec per level).
 * **AcidRain**: Gives nearby players poison II for 4 seconds, 1/45 chance, and a 30 second cool down time (-5sec per level).
 * **Radiant**: Sets all nearby players on fire until they are away from you, 5 Seconds 1/25 chance with a 15 second cool down (-5sec per level).
-* **Pull**: Has a chance to send the player you hit flying at you.
 * **Tamer**: Spawns in a wolf (+1 for every level) that fight with you for one minute. Has a cool down of two minutes.
 * **Guards**: Spawns in an iron golem (+1 for every level) that will fight for you for one minute. Has a cool down of two minutes.
 * **Necromancer**: Spawns in 2 zombie (+2 for every level) that fight with you for one minute. Has a cool down of two minutes.
@@ -55,6 +54,7 @@
 * **Ice-Freeze**: Has a chance to give the player shot slowness.
 * **Lightning**: Has a chance to strike lightning where the arrow lands.
 * **Multi-Arrow**: Has a chance to shoot multiple arrows.
+* **Pull**: Has a chance to send the player you hit flying at you.
 
 ## Swords
 * **Vampire**: Has a chance to heal you by one heart when attacking.
