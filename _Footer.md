@@ -1,0 +1,1 @@
+Just copy and paste the name of the type into the currency: options in the configuration files.
