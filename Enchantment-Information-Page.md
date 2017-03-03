@@ -4,7 +4,6 @@
 Enchantments|Description
 ---|---
 Glowing|Allows the user to see in the dark.
-Glowing| Allows the user to see in the dark.
 Mermaid|Allows the user to breath underwater.
 Implants|Slowly feeds the player as they walk.
 * Commander|Gives nearby faction members haste.
