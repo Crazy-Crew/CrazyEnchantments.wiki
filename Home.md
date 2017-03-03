@@ -1,5 +1,7 @@
 Welcome to the Crazy Enchantments Wiki page.
 
-To view all the Custom Enchantments and see what they do check this [page](https://github.com/kicjow/Crazy-Enchantments/wiki/Enchantment-Information-Page) out.
+Wiki Pages:
 
-To view all the Currency Types check this [page](https://github.com/kicjow/Crazy-Enchantments/wiki/Currency-Types) out.
+* [Custom Enchantment Information](https://github.com/kicjow/Crazy-Enchantments/wiki/Enchantment-Information-Page)
+
+* [Currency Types](https://github.com/kicjow/Crazy-Enchantments/wiki/Currency-Types)
