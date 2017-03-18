@@ -6,7 +6,7 @@ Enchantments|Description
 Glowing|Allows the user to see in the dark.
 Mermaid|Allows the user to breath underwater.
 Implants|Slowly feeds the player as they walk.
-* Commander|Gives nearby faction members haste.
+*Commander|Gives nearby faction members haste.
 
 ## Boots:
 Enchantments|Description
@@ -39,9 +39,9 @@ Drunk|Gives you strength, mining fatigue, and slowness.
 Voodoo|Has a chance to give your attacker weakness.
 Recover|After killing a player you gain regeneration and absorption hearts.
 Cactus|Has a chance to damage the player that damaged you.
-* Angel|Gives nearby faction members regeneration.
+*Angel|Gives nearby faction members regeneration.
 StormCaller|Has a chance to strike the player attacking you.
-* Leadership|When faction members a near it makes you do more damage.
+*Leadership|When faction members a near it makes you do more damage.
 Blizzard|Gives nearby enemies slowness until they are away from you.
 Intimidate|Gives all nearby players on weakness until they are away from you.
 SandStorm|Gives nearby players blindness for 10 seconds, 1/38 chance, and a 30 second cool down time (-5sec per level).
@@ -112,7 +112,7 @@ Enchantments|Description
 ---|---
 Auto-Smelt|Has a chance to smelt ore and drop more then one ore.
 Experience|Has a chance to give you a lot more XP from block breaking.
-Blast|Breaks a radius of 3x3 and gets thicker the higher the level is of the enchantment.
+Blast|Breaks a radius of 3x3 and gets thicker the higher the level is the enchantment.
 Furnace|Always smelts your ores into ingots.
 
 ## Misc:
@@ -122,4 +122,4 @@ HellForged|Place on any item that takes damage and while walking will slowly fix
 
 Any enchantments with * means they only work with one of these plugins. [Feudal](https://www.spigotmc.org/resources/feudal-completely-configurable.22873/), [Factions By Massive Craft](https://www.spigotmc.org/resources/factions.1900/), or [FactionsUUID](https://www.spigotmc.org/resources/factionsuuid.1035/).
 
-Any enchantments with ** means they work with Factions plugins, [World Guard](https://dev.bukkit.org/bukkit-plugins/worldguard/) regions, and [ASkyBlock](https://www.spigotmc.org/resources/a-skyblock.1220/).
+Any enchantments with ** mean they work with Factions plugins, [World Guard](https://dev.bukkit.org/bukkit-plugins/worldguard/) regions, and [ASkyBlock](https://www.spigotmc.org/resources/a-skyblock.1220/).
