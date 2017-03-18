@@ -82,7 +82,7 @@ Headless|Has a chance to drop the enemies's head.
 Inquisitive|Has a chance to give a lot more XP.
 Nutrition|Has a chance to feed you while fighting.
 Obliterate|Has a chance to send your enemy flying backwards.
-Paralyze|Has a chance to give your enemy slowness and mining fatigue.
+Paralyze|Has a chance to lightning strike your enemy and give them slowness and mining fatigue.
 Skill-Swipe|Has a chance to steal your enemies's XP.
 Snare|Has a chance to give your enemy slowness and mining fatigue.
 Trap|Has a chance to give your enemy a high dose of slowness.
