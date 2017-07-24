@@ -1,4 +1,4 @@
-#Commands:
+# Commands:
 Command|Permission|Description
 ---|---|---
 `/Tinker`|`crazyenchantments.tinker`|Opens up the Tinkerer.
@@ -19,7 +19,7 @@ Command|Permission|Description
 `/CE Book <Enchantment> [Lvl] [Amount] [Player]`|`crazyenchantments.book`|Gives a player a Enchantment Book.
 `/CE LostBook <Category> [Amount] [Player]`|`crazyenchantments.lostbook`|Gives a player a Lost Book.
 
-#Options:
+# Options:
 Option|Permission|Description
 ---|---|---
 Sign Shops|`crazyenchantments.sign`|Allows the player to make sign shops.
