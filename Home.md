@@ -10,8 +10,11 @@ Wiki Pages:
 
 Features:
 - [Tinkerer](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#tinkerer)
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Black Smith](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#black-smith)
+- [GKitz](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#gkitz)
+- [Lost Books](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#lost-books)
+- [Rates](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#rates)
+- [Dusts](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#dusts)
+- [Scrolls](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#scrolls)
+- [The Scrambler](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#the-scrambler)
+- [Enchantment Limiter](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#enchantment-limiter)
