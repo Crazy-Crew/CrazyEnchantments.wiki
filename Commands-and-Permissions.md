@@ -25,6 +25,12 @@ Option|Permission|Description
 ---|---|---
 Sign Shops|`crazyenchantments.sign`|Allows the player to make sign shops.
 Max Enchantments|`crazyenchantments.limit.#`|Replace the # with a number to set the limit for how many enchantments a player can have on the item.
-Aura Bypass|`crazyenchantments.aurabypass`|Bypass all the aura enchantment effects. Good for staff so when watching players.
-Gkit Timers|`crazyenchantments.bypass`|Bypass the gkit cooldowns.
 All Commands|`crazyenchantments.admin`|Allows you to access all commands.
+
+# Bypass:
+Option|Permission|Description
+---|---|---
+Max Enchantments|`crazyenchantments.bypass.limit`|Bypasses the enchantment limit.
+Aura Enchantments|`crazyenchantments.bypass.aura`|Bypass all the aura enchantment effects.
+Wings Enemy|`crazyenchantments.bypass.wings`|Bypass the enemy detection for the wings enchantment.
+Gkit Timers|`crazyenchantments.bypass.gkitz`|Bypass the gkit cooldowns.
