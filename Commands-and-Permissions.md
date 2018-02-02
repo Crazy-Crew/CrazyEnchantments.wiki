@@ -4,7 +4,8 @@ Command|Permission|Description
 `/Tinker`|`crazyenchantments.tinker`|Opens up the Tinkerer.
 `/BlackSmith`|`crazyenchantments.blacksmith`|Opens up the Black Smith.
 `/GKitz`|`crazyenchantments.access`|Open the GKitz GUI.
-`/GKitz [Kit] [Player]`|`crazyenchantments.gkitz.<gkit>`|Open the GKitz GUI or get a GKit.
+`/GKitz <Kit>`|`crazyenchantments.gkitz.<gkit>`|Gives the player the gkit.
+`/GKitz <Kit> <Player>`|`crazyenchantments.gkitz.give`|Gives another player a gkit.
 `/GKitz Reset <Kit> [Player]`|`crazyenchantments.reset`|Reset a players gkit cooldown.
 `/CE`|`crazyenchantments.access`|Opens the GUI.
 `/CE Help`|`crazyenchantments.access`|Shows all CE Commands.
