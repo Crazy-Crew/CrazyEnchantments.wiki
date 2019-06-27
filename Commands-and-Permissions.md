@@ -1,28 +1,29 @@
 # Commands:
 Command|Permission|Description
 ---|---|---
-`/Tinker`|`crazyenchantments.tinker`|Opens up the Tinkerer.
-`/BlackSmith`|`crazyenchantments.blacksmith`|Opens up the Black Smith.
-`/GKitz`|`crazyenchantments.access`|Open the GKitz GUI.
-`/GKitz <Kit>`|`crazyenchantments.gkitz.<gkit>`|Gives the player the gkit.
-`/GKitz <Kit> <Player>`|`crazyenchantments.gkitz.give`|Gives another player a gkit.
-`/GKitz Reset <Kit> [Player]`|`crazyenchantments.reset`|Reset a players gkit cooldown.
-`/CE`|`crazyenchantments.access`|Opens the GUI.
-`/CE Help`|`crazyenchantments.access`|Shows all CE Commands.
-`/CE Info [Enchantment]`|`crazyenchantments.info`|Shows info on all Enchantments.
-`/CE Reload`|`crazyenchantments.reload`|Reloads the Config.yml.
-`/CE Remove <Enchantment>`|`crazyenchantments.remove`|Removes an enchantment from the item in your hand.
-`/CE Add <Enchantment> [LvL]`|`crazyenchantments.add`|Adds and enchantment to the item in your hand.
-`/CE Spawn <Enchantment> [Level:#/World:<World>/X:#/Y:#/Z:#]`|`crazyenchantments.spawn`|Drops an enchantment book where you tell it to.
-`/CE Scroll <Black/White/Transmog> [Amount] [Player]`|`crazyenchantments.scroll`|Gives a player scrolls.
-`/CE Crystal [Amount] [Player]`|`crazyenchantments.crystal`|Gives a player Protection Crystal.
-`/CE Scrambler [Amount] [Player]`|`crazyenchantments.scrambler`|Gives a player Scramblers.
-`/CE Dust <Success/Destroy/Mystery> [Amount] [Player] [Percent]`|`crazyenchantments.dust`|Give a player a some Magical Dust.
-`/CE Book <Enchantment> [Lvl] [Amount] [Player]`|`crazyenchantments.book`|Gives a player a Enchantment Book.
-`/CE LostBook <Category> [Amount] [Player]`|`crazyenchantments.lostbook`|Gives a player a Lost Book.
+`/tinker`|`crazyenchantments.tinker`|Opens up the Tinkerer GUI.
+`/blacksmith`|`crazyenchantments.blacksmith`|Opens up the Black Smith GUI.
+`/gkitz`|`crazyenchantments.access`|Open the GKitz GUI.
+`/gkitz <kit>`|`crazyenchantments.gkitz.<gkit>`|Gives you a gkit.
+`/gkitz <kit> <player>`|`crazyenchantments.gkitz.give`|Gives another player a gkit.
+`/gkitz reset <kit> [player]`|`crazyenchantments.reset`|Reset a players gkit cooldown.
+`/ce`|`crazyenchantments.access`|Opens the main menu GUI.
+`/ce help`|`crazyenchantments.access`|Shows all CE commands.
+`/ce info [enchantment]`|`crazyenchantments.info`|Shows info on all enchantments.
+`/ce reload`|`crazyenchantments.reload`|Reloads all the configuration files.
+`/ce remove <enchantment>`|`crazyenchantments.remove`|Removes an enchantment from the item in your hand.
+`/ce add <enchantment> [level]`|`crazyenchantments.add`|Adds and enchantment to the item in your hand.
+`/ce spawn <enchantment> [Level:#/World:<world>/X:#/Y:#/Z:#]`|`crazyenchantments.spawn`|Drops an enchantment book where you tell it to.
+`/ce scroll <black/white/transmog> [amount] [player]`|`crazyenchantments.scroll`|Give a player scrolls.
+`/ce crystal [amount] [player]`|`crazyenchantments.crystal`|Give a player protection crystals.
+`/ce scrambler [amount] [player]`|`crazyenchantments.scrambler`|Give a player scramblers.
+`/ce dust <success/destroy/mystery> [amount] [player] [percent]`|`crazyenchantments.dust`|Give a player a some magical dust.
+`/ce book <enchantment> [level] [amount] [player]`|`crazyenchantments.book`|Give a player enchantment books.
+`/ce book <enchantment> [minlevel-maxlevel] [amount] [player]`|`crazyenchantments.book`|Gives a player an enchantment book with a random level from a set range.
+`/ce lostbook <category> [amount] [player]`|`crazyenchantments.lostbook`|Give a player lost books.
 
 # Options:
-Option|Permission|Description
+Option|Permission|aDescription
 ---|---|---
 Sign Shops|`crazyenchantments.sign`|Allows the player to make sign shops.
 Max Enchantments|`crazyenchantments.limit.#`|Replace the # with a number to set the limit for how many enchantments a player can have on the item.
