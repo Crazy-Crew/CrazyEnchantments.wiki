@@ -3,7 +3,7 @@ Command|Permission|Description
 ---|---|---
 `/tinker`|`crazyenchantments.tinker`|Opens up the Tinkerer GUI.
 `/blacksmith`|`crazyenchantments.blacksmith`|Opens up the Black Smith GUI.
-`/gkitz`|`crazyenchantments.access`|Open the GKitz GUI.
+`/gkitz`|`crazyenchantments.access` **Dev builds use `crazyenchantments.gkitz`**|Open the GKitz GUI.
 `/gkitz <kit>`|`crazyenchantments.gkitz.<gkit>`|Gives you a gkit.
 `/gkitz <kit> <player>`|`crazyenchantments.gkitz.give`|Gives another player a gkit.
 `/gkitz reset <kit> [player]`|`crazyenchantments.reset`|Reset a players gkit cooldown.
