@@ -4,8 +4,8 @@
 - [Custom Enchantment Information](https://github.com/kicjow/Crazy-Enchantments/wiki/Enchantment-Information)
 - [Currency Types](https://github.com/kicjow/Crazy-Enchantments/wiki/Currency-Types)
 - [Vanilla Enchantment Names](https://github.com/kicjow/Crazy-Enchantments/wiki/Vanilla-Enchantment-Names)
-- [Items: Options](https://github.com/badbones69/Crazy-Crates/wiki/Items:-option-values)
-- [Shields and Banners](https://github.com/badbones69/Crazy-Crates/wiki/Shields-and-Banners)
+- [Items: Options](https://github.com/badbones69/Crazy-Enchantments/wiki/Items:-option-values)
+- [Shields and Banners](https://github.com/badbones69/Crazy-Enchantments/wiki/Shields-and-Banners)
 
 ### Features:
 - [Tinkerer](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#tinkerer)
