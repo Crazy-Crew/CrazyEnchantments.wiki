@@ -9,6 +9,7 @@ Command|Permission|Description
 `/gkitz reset <kit> [player]`|`crazyenchantments.reset`|Reset a players gkit cooldown.
 `/ce`|`crazyenchantments.access` **Dev builds use `crazyenchantments.gui`**|Opens the main menu GUI.
 `/ce help`|`crazyenchantments.access`|Shows all CE commands.
+`/ce limit`|`crazyenchantments.limit`|Gives information on the players current enchantment limit.
 `/ce info [enchantment]`|`crazyenchantments.info`|Shows info on all enchantments.
 `/ce reload`|`crazyenchantments.reload`|Reloads all the configuration files.
 `/ce remove <enchantment>`|`crazyenchantments.remove`|Removes an enchantment from the item in your hand.
