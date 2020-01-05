@@ -15,5 +15,6 @@
 - [Rates](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#rates)
 - [Dusts](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#dusts)
 - [Scrolls](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#scrolls)
+- [Protection Crystal](https://github.com/badbones69/Crazy-Enchantments/wiki/Descriptions-of-the-Features#protection-crystal)
 - [The Scrambler](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#the-scrambler)
 - [Enchantment Limiter](https://github.com/kicjow/Crazy-Enchantments/wiki/Descriptions-of-the-Features#enchantment-limiter)
