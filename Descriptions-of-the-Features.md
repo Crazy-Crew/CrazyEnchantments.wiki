@@ -1,6 +1,6 @@
 # Tinkerer
 ### Description:
-The Tinkerer is a recycling tool to get back some kind of reward instead of just throwing it into lava. If you have old enchanted armor, tools, weapons, or enchantment books in your storage that you don't use or don't want you can recycle them to get XP or mystery dust for them.
+The Tinkerer is a recycling tool to get back some kind of reward instead of just throwing it into the lava. If you have old enchanted armor, tools, weapons, or enchantment books in your storage that you don't use or don't want you can recycle them to get XP or mystery dust for them.
 
 ### Example:
 1. Run the command `/Tinkerer` `/Tinker`
@@ -28,31 +28,35 @@ https://github.com/kicjow/Crazy-Enchantments/blob/master/GKitz.yml#L63-L83
 
 # Lost Books
 ### Description:
-The lost books are great for giving a player as a reward because it is an unknown enchantment book. This means the book doesn't know its enchantment until right clicked. When right clicked it will reveal the enchantment that the book is.
+The lost books are great for giving a player as a reward because it is an unknown enchantment book. This means the book doesn't know its enchantment until right-clicked. When right-clicked it will reveal the enchantment that the book is.
 
 # Rates
 ### Success Rate Description:
-Success rates will determine if the enchantment book is added to the item. The higher the rate the better chance you have of it being added to the item. If the success rate succeeded then the enchantment will be added even if destroy rate happens to try and break the item.
+Success rates will determine if the enchantment book is added to the item. The higher the rate the better chance you have of it being added to the item. If the success rate succeeded then the enchantment will be added even if the destroy rate happens to try and break the item.
 ### Destroy Rate Description:
 Destroy rate will break the item and book that is used in the event. If it is successful and the success rate fails then the book and item will both be destroyed unless the item that is being enchanted has a white scroll on it then only the book will break.
 ### No Rate Description:
-If neither the Success or Destroy rate are successful then the enchantment book fails and only the book is destroyed.
+If neither the Success or Destroy rate is successful then the enchantment book fails and only the book is destroyed.
 
-# Dusts
+# Dust
 ### Mystery Dust Description:
-Mystery Dust when right click has a 1/3 chance of being either Success Dust, Destroy Dust, or Failed Dust.
+Mystery Dust when a right-click has a 1/3 chance of being either Success Dust, Destroy Dust, or Failed Dust.
 ### Success Dust Description:
-Success Dust, when dropped onto a custom enchantment book, will make the success rate on the book rise by what ever the % on the book tells you.
+Success Dust, when dropped onto a custom enchantment book, will make the success rate on the book rise by whatever the % on the book tells you.
 ### Destroy Dust Description:
-Destroy Dust when dropped onto a custom enchantment book will make the destroy rate on the book drop by what ever the % on the book tells you.
+Destroy Dust when dropped onto a custom enchantment book will make the destroy rate on the book drop by whatever the % on the book tells you.
 ### Failed Dust Description:
-Failed dust is useless unless you need the gun powder for TnT or Fireworks. Fireworks is a good thing to use this for to make sweet fireworks to put on a show with. (By default it is gun powder and it can be changed in the config)
+Failed dust is useless unless you need the gun powder for TnT or Fireworks. Fireworks is a good thing to use this to make sweet fireworks to put on a show with. (By default it is gun powder and it can be changed in the config)
 
 # Scrolls
 ### White Scroll Description:
 White Scrolls allow the item they are put on to not be broken by the custom enchantments Destroy Rate.
 ### Black Scroll Description:
 Black Scrolls, when put onto an item with custom enchantments, will take a random enchantment off the item and return it to the user as an enchantment book.
+
+# Protection Crystal
+### Description:
+Protection Crystals are used to protect items from being dropped on death. They can be placed on any item and will add lore to the bottom of the item saying it's protected.
 
 # The Scrambler
 ### Description:
