@@ -24,7 +24,7 @@ The Black Smith is used to combine the custom enchantments from items. It acts j
 The GKitz act like normal kits but can have random enchantment levels on the items. This is good for daily or weekly kits so that the player gets armor that can be fully upgraded or will have random leveled enchantments on the items.
 
 ### Example:
-https://github.com/kicjow/Crazy-Enchantments/blob/master/GKitz.yml#L63-L83
+https://github.com/badbones69/Crazy-Enchantments/blob/v1.8/plugin/src/main/resources/GKitz1.13-Up.yml#L42-L65
 
 # Lost Books
 ### Description:
