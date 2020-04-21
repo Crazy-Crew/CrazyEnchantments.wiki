@@ -99,6 +99,7 @@ Berserk|Has a chance to give you strength and mining fatigue when fighting.
 Cursed|Has a chance to give the player you attack mining fatigue.
 Rekt|Has a chance to deal double damage.
 Decapitation|Has a chance to drop the players head on death.
+BattleCry|During combat it has a 10%(+5% per level) chance to send nearby players flying backwards.
 
 ## Tools:
 Enchantments|Description
