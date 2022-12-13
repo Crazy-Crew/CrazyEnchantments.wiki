@@ -14,7 +14,7 @@ Have an issue or bug? Please visit the Discord above or go to the [issues tab](h
 ### Other Resources by BadBones69
 
  - [CrazyCrates](https://www.spigotmc.org/resources/crazy-crates.17599/)
- - [Vouchers](https://www.spigotmc.org/resources/vouchers.13654/)
+ - [CrazyVouchers](https://www.spigotmc.org/resources/vouchers.13654/)
  - [CrazyEnvoys](https://www.spigotmc.org/resources/crazy-envoy.32870/)
 
  ## Maintenance Mode
