@@ -18,3 +18,7 @@
 - [Protection Crystal](https://github.com/Crazy-Crew/CrazyEnchantments/wiki/Descriptions-of-the-Features#protection-crystal)
 - [The Scrambler](https://github.com/Crazy-Crew/CrazyEnchantments/wiki/Descriptions-of-the-Features#the-scrambler)
 - [Enchantment Limiter](https://github.com/Crazy-Crew/CrazyEnchantments/wiki/Descriptions-of-the-Features#enchantment-limiter)
+
+### Developer API
+- [API Intro](https://github.com/Crazy-Crew/CrazyEnchantments/wiki/Developer-API-Introduction)
+- [API Usage](https://github.com/Crazy-Crew/CrazyEnchantments/wiki/Developer-API-Usage)
