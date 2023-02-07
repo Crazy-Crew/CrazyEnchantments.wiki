@@ -38,3 +38,9 @@ Aura Enchantments|`crazyenchantments.bypass.aura`|Bypass all the aura enchantmen
 Wings Enemy|`crazyenchantments.bypass.wings`|Bypass the enemy detection for the wings enchantment.
 Gkit Timers|`crazyenchantments.bypass.gkitz`|Bypass the gkit cooldowns.
 Protection Crystals|`crazyenchantments.bypass.protectioncrystal`|Make protection crystals work every time.
+
+# Permissions:
+Wildcard|Description
+---|---
+`crazyenchantments.player.*`|`Gives access to all player based permissions including the ability to use signs with a limit of 3 enchantments.`
+`crazyenchantments.admin.*`|`Gives access to all admin based permissions including bypasses.`
