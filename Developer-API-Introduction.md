@@ -30,7 +30,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly "com.badbones69.crazyenchantments:crazyenchantments:1.9.7"
+    compileOnly "com.badbones69.crazyenchantments:crazyenchantments-api:1.9.8"
 }
 ```
 </details>
@@ -49,7 +49,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly("com.badbones69.crazyenchantments", "crazyenchantments", "1.9.7")
+    compileOnly("com.badbones69.crazyenchantments", "crazyenchantments-api", "1.9.8")
 }
 ```
 </details>
@@ -62,7 +62,7 @@ dependencies {
 
 ```xml
 <repository>
-  <id>crazycrew-repo-releases</id>
+  <id>crazycrew-releases</id>
   <url>https://repo.crazycrew.us/releases</url>
 </repository>
 ```
@@ -70,8 +70,8 @@ dependencies {
 ```xml
 <dependency>
   <groupId>com.badbones69.crazyenchantments</groupId>
-  <artifactId>crazyenchamtnets</artifactId>
-  <version>1.9.7</version>
+  <artifactId>crazyenchantments-api</artifactId>
+  <version>1.9.8</version>
  </dependency>
 ```
 </details>
