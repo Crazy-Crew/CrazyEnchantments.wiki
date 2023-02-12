@@ -6,8 +6,8 @@ We have a great community discord that has staff willing to help you and figure 
 
 (Please remember we are not **always** at our computers but we try to help when possible!)
 
-## SpigotMC
-Our SpigotMC page is located @ [SpigotMC](https://www.spigotmc.org/resources/crazy-enchantments.16470/)
+## Modrinth
+Our Modrinth page is located @ [CrazyEnchantments](https://modrinth.com/plugin/crazyenchantments)
 
 ## Bugs / Issues
 Have an issue or bug? Please visit the Discord above or go to the [issues tab](https://github.com/Crazy-Crew/CrazyEnchantments/issues) to submit an issue and we will try to work as quickly as we can to get to your submission!
