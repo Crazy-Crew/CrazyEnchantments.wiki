@@ -24,7 +24,7 @@ Command|Permission|Description
 `/ce lostbook <category> [amount] [player]`|`crazyenchantments.lostbook`|Give a player lost books.
 
 # Options:
-Option|Permission|aDescription
+Option|Permission|Description
 ---|---|---
 Sign Shops|`crazyenchantments.sign`|Allows the player to make sign shops.
 Max Enchantments|`crazyenchantments.limit.#`|Replace the # with a number to set the limit for how many enchantments a player can have on the item.
