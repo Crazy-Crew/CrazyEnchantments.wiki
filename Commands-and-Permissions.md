@@ -13,7 +13,7 @@ Command|Permission|Description
 `/ce info [enchantment]`|`crazyenchantments.info`|Shows info on all enchantments.
 `/ce reload`|`crazyenchantments.reload`|Reloads all the configuration files.
 `/ce remove <enchantment>`|`crazyenchantments.remove`|Removes an enchantment from the item in your hand.
-`/ce add <enchantment> [level]`|`crazyenchantments.add`|Adds and enchantment to the item in your hand.
+`/ce add <enchantment> [level]`|`crazyenchantments.add`|Adds an enchantment to the item in your hand.
 `/ce spawn <enchantment> [Level:#/World:<world>/X:#/Y:#/Z:#]`|`crazyenchantments.spawn`|Drops an enchantment book where you tell it to.
 `/ce scroll <black/white/transmog> [amount] [player]`|`crazyenchantments.scroll`|Give a player scrolls.
 `/ce crystal [amount] [player]`|`crazyenchantments.crystal`|Give a player protection crystals.
