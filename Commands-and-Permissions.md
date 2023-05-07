@@ -35,6 +35,7 @@ Option|Permission|Description
 ---|---|---
 Max Enchantments|`crazyenchantments.bypass.limit`|Bypasses the enchantment limit.
 Aura Enchantments|`crazyenchantments.bypass.aura`|Bypass all the aura enchantment effects.
+Blast Enchantment|`crazyenchantments.blast.use`|Allows you to use Blast.
 Wings Enemy|`crazyenchantments.bypass.wings`|Bypass the enemy detection for the wings enchantment.
 Gkit Timers|`crazyenchantments.bypass.gkitz`|Bypass the gkit cooldowns.
 Protection Crystals|`crazyenchantments.bypass.protectioncrystal`|Make protection crystals work every time.
