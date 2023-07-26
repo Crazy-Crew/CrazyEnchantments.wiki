@@ -7,7 +7,7 @@ Command|Permission|Description
 `/gkitz <kit>`|`crazyenchantments.gkitz.<gkit>`|Gives you a gkit.
 `/gkitz <kit> <player>`|`crazyenchantments.gkitz.give`|Gives another player a gkit.
 `/gkitz reset <kit> [player]`|`crazyenchantments.reset`|Reset a players gkit cooldown.
-`/ce`|`crazyenchantments.access` **Dev builds use `crazyenchantments.gui`**|Opens the main menu GUI.
+`/ce`|`crazyenchantments.gui`|Opens the main menu GUI.
 `/ce help`|`crazyenchantments.access`|Shows all CE commands.
 `/ce limit`|`crazyenchantments.limit`|Gives information on the players current enchantment limit.
 `/ce info [enchantment]`|`crazyenchantments.info`|Shows info on all enchantments.
