@@ -1,1 +1,1 @@
-https://docs.crazycrew.us/crazyenchantments/home
+# Wiki is migrating to https://docs.crazycrew.us/crazyenchantments/home
