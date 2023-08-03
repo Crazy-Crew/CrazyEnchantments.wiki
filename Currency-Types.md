@@ -1,9 +1,1 @@
-# List of all the currency types currently supported.
-
-Type|Plugin|Description
----|---|---
-XP_Level|No plugin needed.|Uses the xp levels a player has.
-XP_Total|No plugin needed.|Uses the total xp/exp a player has.
-Vault|https://dev.bukkit.org/projects/vault|Uses the Money that is hooked into vault.
-
-Just copy and paste the name of the type into the currency: options in the configuration files.
+# Wiki is migrating to https://docs.crazycrew.us/crazyenchantments/home
